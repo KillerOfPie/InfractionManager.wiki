@@ -1,0 +1,1 @@
+All commands and permissions will be listed here
