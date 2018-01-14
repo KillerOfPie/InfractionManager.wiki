@@ -1,0 +1,3 @@
+Welcome to the InfractionManager wiki!
+
+I will add into this in a bit...
