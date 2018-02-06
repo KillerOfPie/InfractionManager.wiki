@@ -9,3 +9,4 @@ You may contact the author for any reason [on SpigotMC](https://www.spigotmc.org
 * [Commands](Commands)
 * [Parameters](Parameters)
 * [Config](Configuration)
+* [Import](Import)
