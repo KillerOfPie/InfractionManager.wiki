@@ -21,7 +21,7 @@ All permissions start with `infractionmanager.`
     <td>Shows command usage</td>
   </tr>
   <tr height="85">
-    <td>/im create &lt;P&gt; &lt;T&gt; &lt;R&gt;</td>
+    <td>/im create &lt;P&gt; &lt;T&gt; &lt;R&gt; [E]</td>
     <td>new</td>
     <td>create</td>
     <td>Creates new infraction(s)</td>
@@ -32,7 +32,9 @@ All permissions start with `infractionmanager.`
     <td>view <br/> 
         view.other</td>
     <td>Shows amount of infractions, or if type<br /> 
-        is specified, shows detailed infractions</td>
+        is specified, shows detailed infractions<br />
+        if only using player name 'p' identifier<br />
+        not needed</td>
   </tr>
   <tr height="85">
     <td>/im remove &lt;P&gt; &lt;T&gt; &lt;N&gt;</td>
