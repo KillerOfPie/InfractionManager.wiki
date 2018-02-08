@@ -3,7 +3,7 @@ This plugin helps server staff keep track of players who have broken rules as we
 
 #### Author: KillerOfPie
 #### Name: InfractionManager
-#### Version: 1.0.1-BETA
+#### Version: 1.0.3-BETA
 #### Tested MC versions: MC-1.12.x
 <pre>    Note: Should work on the rest, however they have not been tested</pre>
 
